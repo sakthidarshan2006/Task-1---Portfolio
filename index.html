@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sakthi Darshan - DevOps Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <header class="navbar">
+        <div class="brand">
+            <i class="fas fa-cloud"></i> Sakthi Darshan
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-rocket"></i> Aspiring DevOps Engineer
+            </div>
+            <h1>Hi, I'm <span class="highlight">Sakthi Darshan</span></h1>
+            <p>
+                B.Tech IT Student | 9.4 CGPA | Passionate about Cloud Computing,
+                Automation, and building scalable infrastructure.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-arrow-right"></i> View My Work
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-envelope"></i> Contact Me
+                </a>
+            </div>
+            <div class="hero-social">
+                <a href="https://www.linkedin.com/in/sakthi-darshan-3ba195334" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/your-username" target="_blank" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="mailto:sakthi2006darshan@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I'm a 3rd-year B.Tech Information Technology student at
+                        K. Ramakrishnan College of Technology with a strong passion
+                        for <strong>DevOps, Cloud Computing, and Automation</strong>.
+                    </p>
+                    <p>
+                        With a CGPA of 9.4, I've built a solid foundation in
+                        <strong>Java, Python, MySQL, and Linux</strong>. I'm actively
+                        learning Docker, Git, and CI/CD pipelines to become a
+                        well-rounded DevOps Engineer.
+                    </p>
+                    <p>
+                        Recently completed a <strong>Database Administration Internship</strong>
+                        at G-TEC Education and built projects including an
+                        <strong>IoT hearing aid prototype (Vibrawave)</strong> and
+                        an <strong>Inventory Management System</strong>.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">9.4</span>
+                            <span class="stat-label">CGPA</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Python Solutions</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-skills">
+                    <h3>Tech Stack</h3>
+                    <div class="skills-grid">
+                        <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+                        <span class="skill-tag"><i class="fab fa-java"></i> Java</span>
+                        <span class="skill-tag"><i class="fas fa-database"></i> MySQL</span>
+                        <span class="skill-tag"><i class="fas fa-leaf"></i> MongoDB</span>
+                        <span class="skill-tag"><i class="fab fa-docker"></i> Docker</span>
+                        <span class="skill-tag"><i class="fas fa-code-branch"></i> Git</span>
+                        <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
+                        <span class="skill-tag"><i class="fab fa-aws"></i> AWS</span>
+                        <span class="skill-tag"><i class="fab fa-linux"></i> Linux</span>
+                        <span class="skill-tag"><i class="fas fa-cloud"></i> CloudFront</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-warehouse"></i>
+                    </div>
+                    <h3>Inventory Management System</h3>
+                    <p>
+                        Relational database for product, supplier, and order management.
+                        Normalized schema up to 3NF with complex JOIN queries.
+                    </p>
+                    <div class="project-tech">
+                        <span>MySQL</span>
+                        <span>DBMS</span>
+                        <span>SQL</span>
+                    </div>
+                    <a href="#" class="project-link">View on GitHub <i class="fas fa-arrow-right"></i></a>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-ear-deaf"></i>
+                    </div>
+                    <h3>Vibrawave – Hearing Aid</h3>
+                    <p>
+                        IoT prototype converting sound to tactile vibrations via teeth.
+                        Uses BLDC motor, Bluetooth neckband, and dental nerve stimulation.
+                    </p>
+                    <div class="project-tech">
+                        <span>IoT</span>
+                        <span>Bluetooth</span>
+                        <span>Embedded</span>
+                    </div>
+                    <a href="#" class="project-link">View on GitHub <i class="fas fa-arrow-right"></i></a>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>HackerRank Python Solutions</h3>
+                    <p>
+                        50+ Python problem-solving solutions uploaded to GitHub.
+                        Covers strings, lists, dictionaries, sets, and algorithms.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>DSA</span>
+                        <span>Git</span>
+                    </div>
+                    <a href="#" class="project-link">View on GitHub <i class="fas fa-arrow-right"></i></a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-subtitle">
+                I'm currently open to <strong>DevOps</strong> and
+                <strong>Software Development</strong> internships.
+                Feel free to reach out!
+            </p>
+            <div class="contact-links">
+                <a href="mailto:sakthi2006darshan@gmail.com" class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>sakthi2006darshan@gmail.com</span>
+                </a>
+                <a href="https://www.linkedin.com/in/sakthi-darshan-3ba195334" target="_blank" class="contact-item">
+                    <i class="fab fa-linkedin-in"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/your-username" target="_blank" class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="tel:+917904560269" class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+91 7904560269</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <p>
+                &copy; 2026 Sakthi Darshan K &bull;
+                Built with <i class="fas fa-heart" style="color: #ff6b6b;"></i>
+                on <strong>AWS S3 + CloudFront</strong>
+            </p>
+            <p class="footer-small">
+                <i class="fas fa-code"></i> DevOps Intern Task
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
